@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img">
+  <title>Student Pass/Fail Prediction project: exploring academic data for prediction</title>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; }
+    .ink { fill: #29233a; } .muted { fill: #716d7c; } .accent { fill: #7757c8; }
+    .trace { stroke-dasharray: 5 10; animation: flow 22s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -165; } }
+    @media (prefers-reduced-motion: reduce) { .trace { animation: none; } }
+  </style>
+  <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7757c8" stroke-opacity=".06"/></pattern></defs>
+  <rect width="720" height="300" rx="16" fill="#f8f6ff"/><rect width="720" height="300" rx="16" fill="url(#grid)"/>
+  <text x="36" y="47" class="accent" font-size="17" font-weight="700" letter-spacing="1.5">02 / LEARNING DATA</text>
+  <text x="34" y="105" class="ink" font-size="30" font-weight="700">Student Pass/Fail Prediction</text>
+  <text x="36" y="155" class="muted" font-size="24">Explores academic data for</text>
+  <text x="36" y="187" class="muted" font-size="24">pass/fail prediction.</text>
+  <text x="36" y="247" class="accent" font-size="19" font-weight="700">PYTHON  /  ACADEMIC DATA</text>
+  <rect x="570" y="65" width="93" height="166" rx="10" fill="#fff" stroke="#ded7ea" stroke-width="2"/>
+  <path d="M585 99h10l6 6-6 6h-10zm0 38h10l6 6-6 6h-10zm0 38h10l6 6-6 6h-10" fill="none" stroke="#7757c8" stroke-width="2"/>
+  <path d="M611 105h38m-38 44h38m-38 44h38" stroke="#ded7ea" stroke-width="3" stroke-linecap="round"/>
+  <path class="trace" d="M680 85v135" stroke="#c995b0" stroke-width="2"/>
+</svg>

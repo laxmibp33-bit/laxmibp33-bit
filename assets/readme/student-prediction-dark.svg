@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img">
+  <title>Student Pass/Fail Prediction project card</title>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; }
+    .ink { fill: #f3effb; } .muted { fill: #c2b9d1; } .accent { fill: #c3afff; } .line { stroke: #50465f; }
+    .trace { stroke-dasharray: 6 10; animation: flow 22s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -176; } }
+    @media (max-width: 600px) { .title { font-size: 43px; } .copy { font-size: 39px; } .tag { font-size: 33px; } .label { font-size: 30px; } }
+    @media (prefers-reduced-motion: reduce) { .trace { animation: none; } }
+  </style>
+  <defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#c3afff" stroke-opacity=".07"/></pattern></defs>
+  <rect width="1200" height="270" rx="18" fill="#211c2e"/><rect width="1200" height="270" rx="18" fill="url(#grid)"/>
+  <path d="M32 18V252M1168 18V252" class="line" stroke-dasharray="2 8"/>
+  <text x="66" y="54" class="label accent" font-size="15" font-weight="700" letter-spacing="2.5">02 / LEARNING DATA</text>
+  <text x="64" y="111" class="title ink" font-size="29" font-weight="700">Student Pass/Fail Prediction</text>
+  <text x="66" y="157" class="copy muted" font-size="20">Explores academic-performance data as a basis for pass/fail prediction.</text>
+  <text x="66" y="211" class="tag accent" font-size="16" font-weight="700">PYTHON  /  ACADEMIC DATA</text>
+  <rect x="918" y="66" width="180" height="156" rx="12" fill="#292337" stroke="#50465f" stroke-width="2"/>
+  <path d="M946 98h17l8 8-8 8h-17zm0 42h17l8 8-8 8h-17zm0 42h17l8 8-8 8h-17" fill="none" stroke="#c3afff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M987 106h75M987 150h75M987 194h75" class="line" stroke-width="4" stroke-linecap="round"/>
+  <path d="M1131 70v145" class="trace" stroke="#8a76aa" stroke-width="3"/>
+  <circle cx="1131" cy="91" r="7" fill="#c3afff"/><circle cx="1131" cy="145" r="7" fill="#d5a4bd"/><circle cx="1131" cy="199" r="7" fill="#8fca9b"/>
+</svg>

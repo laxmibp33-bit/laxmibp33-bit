@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img">
+  <title>Weather Temperature Prediction project: exploring weather-data patterns</title>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; }
+    .ink { fill: #29233a; } .muted { fill: #716d7c; } .accent { fill: #7757c8; }
+    .trace { stroke-dasharray: 6 10; animation: flow 24s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -168; } }
+    @media (prefers-reduced-motion: reduce) { .trace { animation: none; } }
+  </style>
+  <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7757c8" stroke-opacity=".06"/></pattern></defs>
+  <rect width="720" height="300" rx="16" fill="#f8f6ff"/><rect width="720" height="300" rx="16" fill="url(#grid)"/>
+  <text x="36" y="47" class="accent" font-size="17" font-weight="700" letter-spacing="1.5">03 / WEATHER PATTERNS</text>
+  <text x="34" y="105" class="ink" font-size="27" font-weight="700">Weather Temperature Prediction</text>
+  <text x="36" y="155" class="muted" font-size="24">Explores weather patterns</text>
+  <text x="36" y="187" class="muted" font-size="24">to predict temperatures.</text>
+  <text x="36" y="247" class="accent" font-size="19" font-weight="700">PYTHON  /  PREDICTION</text>
+  <circle cx="615" cy="111" r="32" fill="#eee9fb" stroke="#cfc2e8" stroke-width="2"/>
+  <path d="M615 65V52m0 118v-13m46-46h13m-118 0h13m80-34 9-9m-84 84 9-9m66 0 9 9m-84-84 9 9" stroke="#c99563" stroke-width="3" stroke-linecap="round"/>
+  <path d="M667 159v48a21 21 0 1 1-30 0v-48a15 15 0 1 1 30 0z" fill="#fff" stroke="#ded7ea" stroke-width="2"/>
+  <path d="M652 168v49" stroke="#c995b0" stroke-width="6" stroke-linecap="round"/>
+  <path class="trace" d="m575 253 21-19 20 9 24-34" fill="none" stroke="#7757c8" stroke-width="3"/>
+</svg>

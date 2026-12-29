@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img">
+  <title>Weather Temperature Prediction project card</title>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; }
+    .ink { fill: #29233a; } .muted { fill: #716d7c; } .accent { fill: #7757c8; } .line { stroke: #ded7ea; }
+    .trace { stroke-dasharray: 8 12; animation: flow 24s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -200; } }
+    @media (max-width: 600px) { .title { font-size: 42px; } .copy { font-size: 41px; } .tag { font-size: 33px; } .label { font-size: 30px; } }
+    @media (prefers-reduced-motion: reduce) { .trace { animation: none; } }
+  </style>
+  <defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7757c8" stroke-opacity=".06"/></pattern></defs>
+  <rect width="1200" height="270" rx="18" fill="#f8f6ff"/><rect width="1200" height="270" rx="18" fill="url(#grid)"/>
+  <path d="M32 18V252M1168 18V252" class="line" stroke-dasharray="2 8"/>
+  <text x="66" y="54" class="label accent" font-size="15" font-weight="700" letter-spacing="2.5">03 / WEATHER PATTERNS</text>
+  <text x="64" y="111" class="title ink" font-size="29" font-weight="700">Weather Temperature Prediction</text>
+  <text x="66" y="157" class="copy muted" font-size="20">Explores weather-data patterns to predict temperature values.</text>
+  <text x="66" y="211" class="tag accent" font-size="16" font-weight="700">PYTHON  /  PREDICTION</text>
+  <circle cx="993" cy="120" r="37" fill="#eee9fb" stroke="#cfc2e8" stroke-width="2"/>
+  <path d="M993 65v-14m0 138v-14m55-55h14m-138 0h14m94-39 10-10m-98 98 10-10m78 0 10 10m-98-98 10 10" stroke="#c99563" stroke-width="4" stroke-linecap="round"/>
+  <path d="M1080 82v107a30 30 0 1 1-40 0V82a20 20 0 1 1 40 0z" fill="#fff" stroke="#ded7ea" stroke-width="3"/>
+  <path d="M1060 91v108" stroke="#c995b0" stroke-width="9" stroke-linecap="round"/>
+  <path class="trace" d="M907 226c24-14 40-34 61-28s34 7 51-13" fill="none" stroke="#7757c8" stroke-width="3" stroke-linecap="round"/>
+</svg>

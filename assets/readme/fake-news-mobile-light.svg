@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img">
+  <title>Fake News Detection project: text classification and misleading news</title>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; }
+    .ink { fill: #29233a; } .muted { fill: #716d7c; } .accent { fill: #7757c8; }
+    .trace { stroke-dasharray: 5 10; animation: flow 22s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -165; } }
+    @media (prefers-reduced-motion: reduce) { .trace { animation: none; } }
+  </style>
+  <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7757c8" stroke-opacity=".06"/></pattern></defs>
+  <rect width="720" height="300" rx="16" fill="#f8f6ff"/><rect width="720" height="300" rx="16" fill="url(#grid)"/>
+  <text x="36" y="47" class="accent" font-size="17" font-weight="700" letter-spacing="1.5">04 / TEXT CLASSIFICATION</text>
+  <text x="34" y="105" class="ink" font-size="32" font-weight="700">Fake News Detection</text>
+  <text x="36" y="155" class="muted" font-size="24">Investigates text classification</text>
+  <text x="36" y="187" class="muted" font-size="24">for misleading news.</text>
+  <text x="36" y="247" class="accent" font-size="19" font-weight="700">PYTHON  /  AI + MACHINE LEARNING</text>
+  <rect x="566" y="60" width="90" height="166" rx="7" fill="#fff" stroke="#ded7ea" stroke-width="2"/>
+  <path d="M579 84h62m-62 19h48m-48 19h57m-57 19h38m-38 19h55m-55 19h42" stroke="#c7bfd4" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="675" cy="191" r="18" fill="none" stroke="#7757c8" stroke-width="3"/>
+  <path d="m689 205 17 17" stroke="#7757c8" stroke-width="5" stroke-linecap="round"/>
+  <path class="trace" d="m667 191 6 6 12-13" fill="none" stroke="#c995b0" stroke-width="3"/>
+</svg>

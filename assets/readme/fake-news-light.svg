@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img">
+  <title>Fake News Detection project card</title>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; }
+    .ink { fill: #29233a; } .muted { fill: #716d7c; } .accent { fill: #7757c8; } .line { stroke: #ded7ea; }
+    .trace { stroke-dasharray: 6 12; animation: flow 22s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -180; } }
+    @media (max-width: 600px) { .title { font-size: 46px; } .copy { font-size: 40px; } .tag { font-size: 33px; } .label { font-size: 30px; } }
+    @media (prefers-reduced-motion: reduce) { .trace { animation: none; } }
+  </style>
+  <defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7757c8" stroke-opacity=".06"/></pattern></defs>
+  <rect width="1200" height="270" rx="18" fill="#f8f6ff"/><rect width="1200" height="270" rx="18" fill="url(#grid)"/>
+  <path d="M32 18V252M1168 18V252" class="line" stroke-dasharray="2 8"/>
+  <text x="66" y="54" class="label accent" font-size="15" font-weight="700" letter-spacing="2.5">04 / TEXT CLASSIFICATION</text>
+  <text x="64" y="111" class="title ink" font-size="31" font-weight="700">Fake News Detection</text>
+  <text x="66" y="157" class="copy muted" font-size="20">Investigates text classification for identifying misleading news.</text>
+  <text x="66" y="211" class="tag accent" font-size="16" font-weight="700">PYTHON  /  AI + MACHINE LEARNING</text>
+  <rect x="929" y="54" width="159" height="172" rx="8" fill="#fff" stroke="#ded7ea" stroke-width="2"/>
+  <path d="M951 82h115M951 103h90M951 124h107M951 145h72M951 166h96M951 187h62" stroke="#c7bfd4" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="1110" cy="171" r="31" fill="none" stroke="#7757c8" stroke-width="5"/>
+  <path d="m1133 194 24 24" stroke="#7757c8" stroke-width="7" stroke-linecap="round"/>
+  <path class="trace" d="M1100 171l8 8 16-18" fill="none" stroke="#c995b0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img">
+  <title>Laxmi Patil — computer science student and aspiring web developer</title>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; }
+    .ink { fill: #f3effb; }
+    .muted { fill: #c2b9d1; }
+    .accent { fill: #c3afff; }
+    .rule { stroke: #50465f; }
+    .orbit { transform-box: fill-box; transform-origin: center; animation: orbit 34s linear infinite; }
+    .spark { transform-box: fill-box; transform-origin: center; animation: breathe 8s ease-in-out infinite; }
+    @keyframes orbit { to { transform: rotate(360deg); } }
+    @keyframes breathe { 50% { opacity: .46; transform: scale(.94); } }
+    @media (max-width: 600px) {
+      .name { font-size: 88px; }
+      .role { font-size: 48px; }
+      .statement { font-size: 42px; }
+      .kicker { font-size: 32px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .orbit, .spark { animation: none; } }
+  </style>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#c3afff" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="400" rx="22" fill="#211c2e"/>
+  <rect width="1200" height="400" rx="22" fill="url(#grid)"/>
+  <path d="M0 315H1200" class="rule" stroke-width="1"/>
+  <path d="M36 0V400M1164 0V400" class="rule" stroke-width="1" stroke-dasharray="2 8"/>
+  <rect x="58" y="46" width="8" height="8" rx="4" fill="#c3afff"/>
+  <text x="79" y="55" class="kicker accent" font-size="18" font-weight="700" letter-spacing="3">FIELD NOTES / COMPUTER SCIENCE</text>
+  <text x="64" y="156" class="name ink" font-size="76" font-weight="700" letter-spacing="-3">Laxmi Patil</text>
+  <text x="68" y="215" class="role ink" font-size="27" font-weight="700" letter-spacing="1.1">COMPUTER SCIENCE STUDENT</text>
+  <text x="68" y="257" class="role accent" font-size="27" font-weight="700" letter-spacing="1.1">ASPIRING WEB DEVELOPER</text>
+  <text x="68" y="295" class="statement muted" font-size="20">Learning, building, and growing</text>
+  <text x="68" y="323" class="statement muted" font-size="20">one project at a time.</text>
+  <path d="M0 343H1200" class="rule" stroke-width="1"/>
+  <text x="68" y="372" class="kicker muted" font-size="13" font-weight="700" letter-spacing="2">GOVERNMENT POLYTECHNIC, SADALGA  /  SEMESTER 06</text>
+  <path d="M861 400V236c0-91 62-160 151-160s151 69 151 160v164" fill="#342b46" stroke="#594d6e" stroke-width="2"/>
+  <path d="M888 400V245c0-75 50-132 124-132s124 57 124 132v155" fill="#292337" stroke="#50465f" stroke-width="2"/>
+  <g class="orbit" fill="none" stroke="#c3afff">
+    <ellipse cx="1012" cy="247" rx="161" ry="66" stroke-opacity=".58" stroke-width="1.5"/>
+    <ellipse cx="1012" cy="247" rx="111" ry="150" stroke-opacity=".45" stroke-width="1.5"/>
+    <circle cx="1012" cy="247" r="44" stroke="#c3afff" stroke-width="2"/>
+  </g>
+  <path d="M954 260l35-39 24 24 51-59" fill="none" stroke="#d2c3ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1064" cy="186" r="6" fill="#d2c3ff"/>
+  <path d="M941 285H1083" stroke="#50465f" stroke-width="2" stroke-dasharray="4 7"/>
+  <circle class="spark" cx="1134" cy="100" r="8" fill="#d5a4bd"/>
+  <path d="M917 145l8 13 13 8-13 8-8 13-8-13-13-8 13-8z" fill="#776594"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="250" viewBox="0 0 720 250" role="img">
+  <title>Thanks for reading. Keep learning. Keep building.</title>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; }
+    .ink { fill: #f3effb; } .muted { fill: #c2b9d1; } .accent { fill: #c3afff; }
+    .orbit { transform-box: fill-box; transform-origin: center; animation: drift 36s linear infinite; }
+    @keyframes drift { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .orbit { animation: none; } }
+  </style>
+  <rect width="720" height="250" rx="18" fill="#211c2e"/>
+  <text x="36" y="52" class="accent" font-size="18" font-weight="700" letter-spacing="1.7">END OF NOTEBOOK / NEXT IDEA</text>
+  <text x="34" y="121" class="ink" font-size="38" font-weight="700">Thanks for reading.</text>
+  <text x="36" y="165" class="muted" font-size="25">Keep learning. Keep building.</text>
+  <g class="orbit" fill="none" stroke="#c3afff">
+    <ellipse cx="573" cy="197" rx="94" ry="33" stroke-opacity=".7" stroke-width="2"/>
+    <ellipse cx="573" cy="197" rx="43" ry="67" stroke-opacity=".5" stroke-width="2"/>
+    <circle cx="573" cy="197" r="13" fill="#342b46" stroke="#c3afff" stroke-width="2"/>
+  </g>
+  <circle cx="676" cy="177" r="6" fill="#d5a4bd"/>
+</svg>

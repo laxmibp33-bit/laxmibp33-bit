@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="76" viewBox="0 0 1200 76" role="img">
+  <title>Section divider: study, build, refine</title>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; }
+    .label { fill: #c2b9d1; }
+    .dash { stroke-dasharray: 3 12; animation: travel 30s linear infinite; }
+    @keyframes travel { to { stroke-dashoffset: -300; } }
+    @media (max-width: 600px) { .label { font-size: 38px; } }
+    @media (prefers-reduced-motion: reduce) { .dash { animation: none; } }
+  </style>
+  <path d="M38 38H458M742 38H1162" fill="none" stroke="#50465f" stroke-width="2"/>
+  <path class="dash" d="M38 38H458M742 38H1162" fill="none" stroke="#9b87c8" stroke-width="2"/>
+  <circle cx="600" cy="38" r="24" fill="#342b46" stroke="#594d6e" stroke-width="2"/>
+  <path d="M589 38h22m-11-11v22" stroke="#c3afff" stroke-width="2"/>
+  <text x="600" y="72" class="label" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="2">STUDY  /  BUILD  /  REFINE</text>
+</svg>

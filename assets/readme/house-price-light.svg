@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img">
+  <title>House Price Prediction project card</title>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; }
+    .ink { fill: #29233a; } .muted { fill: #716d7c; } .accent { fill: #7757c8; } .line { stroke: #ded7ea; }
+    .trace { stroke-dasharray: 8 12; animation: flow 20s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -200; } }
+    @media (max-width: 600px) { .title { font-size: 46px; } .copy { font-size: 41px; } .tag { font-size: 33px; } .label { font-size: 30px; } }
+    @media (prefers-reduced-motion: reduce) { .trace { animation: none; } }
+  </style>
+  <defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7757c8" stroke-opacity=".06"/></pattern></defs>
+  <rect width="1200" height="270" rx="18" fill="#f8f6ff"/><rect width="1200" height="270" rx="18" fill="url(#grid)"/>
+  <path d="M32 18V252M1168 18V252" class="line" stroke-dasharray="2 8"/>
+  <text x="66" y="54" class="label accent" font-size="15" font-weight="700" letter-spacing="2.5">01 / PREDICTION STUDY</text>
+  <text x="64" y="111" class="title ink" font-size="31" font-weight="700">House Price Prediction</text>
+  <text x="66" y="157" class="copy muted" font-size="20">Explores whether property features can help estimate house prices.</text>
+  <text x="66" y="211" class="tag accent" font-size="16" font-weight="700">PYTHON  /  MACHINE LEARNING</text>
+  <path d="M885 218H1134M885 162H1134M885 106H1134" class="line"/>
+  <path class="trace" d="M893 198l49-23 42 13 53-61 45 14 46-39" fill="none" stroke="#7757c8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1083" cy="127" r="6" fill="#c995b0"/><circle cx="1128" cy="102" r="7" fill="#7757c8"/>
+  <path d="M946 223V78c0-33 25-58 58-58s58 25 58 58v145" fill="none" stroke="#cfc2e8" stroke-width="2"/>
+</svg>

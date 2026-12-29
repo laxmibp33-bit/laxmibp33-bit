@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="490" viewBox="0 0 1200 490" role="img">
+  <title>Skills grouped as a learning toolkit: web, programming, version control, data and artificial intelligence</title>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; }
+    .ink { fill: #f3effb; } .muted { fill: #c2b9d1; } .accent { fill: #c3afff; } .line { stroke: #50465f; }
+    .route { stroke-dasharray: 4 12; animation: flow 28s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -224; } }
+    @media (max-width: 600px) { .heading { font-size: 55px; } .group { font-size: 34px; } .skills { font-size: 43px; } .index { font-size: 29px; } }
+    @media (prefers-reduced-motion: reduce) { .route { animation: none; } }
+  </style>
+  <defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#c3afff" stroke-opacity=".07"/></pattern></defs>
+  <rect width="1200" height="490" rx="18" fill="#211c2e"/><rect width="1200" height="490" rx="18" fill="url(#grid)"/>
+  <text x="68" y="58" class="heading ink" font-size="26" font-weight="700">A toolkit in progress</text>
+  <text x="1132" y="57" class="index muted" text-anchor="end" font-size="14" font-weight="700" letter-spacing="2">LEARN / MAKE / REPEAT</text>
+  <path d="M68 79H1132" class="line"/>
+  <path class="route" d="M101 125V419" fill="none" stroke="#9581bd" stroke-width="2"/>
+  <circle cx="101" cy="129" r="7" fill="#c3afff"/><circle cx="101" cy="223" r="7" fill="#d5a4bd"/><circle cx="101" cy="317" r="7" fill="#a5b88a"/><circle cx="101" cy="411" r="7" fill="#c3afff"/>
+  <path d="M126 129H1132M126 223H1132M126 317H1132M126 411H1132" class="line"/>
+  <text x="151" y="124" class="group accent" font-size="16" font-weight="700" letter-spacing="1.5">01 / WEB</text>
+  <text x="420" y="136" class="skills ink" font-size="23">HTML  ·  CSS  ·  JavaScript</text>
+  <path d="M1071 120h18v18h-18zm9-9v36m-18-18h36" fill="none" stroke="#8a78aa" stroke-width="2"/>
+  <text x="151" y="218" class="group accent" font-size="16" font-weight="700" letter-spacing="1.5">02 / PROGRAMMING</text>
+  <text x="420" y="230" class="skills ink" font-size="23">Python  ·  Java</text>
+  <path d="M1065 214l14-10 14 10-14 10-14-10zm14 10v17m-14-7 14 7 14-7" fill="none" stroke="#d5a4bd" stroke-width="2"/>
+  <text x="151" y="312" class="group accent" font-size="16" font-weight="700" letter-spacing="1.5">03 / VERSION CONTROL</text>
+  <text x="420" y="324" class="skills ink" font-size="23">Git  ·  GitHub</text>
+  <circle cx="1079" cy="312" r="8" fill="none" stroke="#a5b88a" stroke-width="2"/><circle cx="1061" cy="329" r="5" fill="#a5b88a"/><circle cx="1098" cy="329" r="5" fill="#a5b88a"/><path d="m1073 318-9 7m21-7 10 7" stroke="#a5b88a" stroke-width="2"/>
+  <text x="151" y="406" class="group accent" font-size="16" font-weight="700" letter-spacing="1.5">04 / DATA + INTELLIGENCE</text>
+  <text x="420" y="418" class="skills ink" font-size="22">MySQL  ·  Machine Learning  ·  Artificial Intelligence</text>
+  <path d="M1063 405h32m-16-16v32m-23-23 46 46m0-46-46 46" stroke="#9581bd" stroke-width="2"/>
+</svg>
